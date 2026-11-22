@@ -1,0 +1,58 @@
+# Build
+build/
+out/
+bin/
+obj/
+cmake-build-*/
+
+# Oggetti e librerie
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.d
+*.pch
+*.gch
+
+# Eseguibili
+*.exe
+*.out
+*.app
+
+# CMake
+cmake-build-debug/CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+_deps/
+
+# IDE / editor
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Debug / profiling
+*.pdb
+*.ilk
+*.dSYM/
+core
+core.*
+*.log
+.cache/
+
+# Dipendenze
+vcpkg_installed/
+.conan/
+
+# Segreti / config locali
+.env
+*.key
