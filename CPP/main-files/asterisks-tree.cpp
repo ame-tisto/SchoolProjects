@@ -1,3 +1,4 @@
+// Fatto da ametisto
 #include <iostream>
 using namespace std;
 static void versioneSemplice() {

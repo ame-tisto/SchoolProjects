@@ -3,4 +3,4 @@ project(CPP)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(CPP main-files/asterisks-tree.cpp)
+add_executable(CPP main-files/random-number.cpp)

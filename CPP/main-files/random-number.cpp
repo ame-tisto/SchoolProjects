@@ -4,9 +4,10 @@
 using namespace std;
 
 int main() {
+    cout << nullptr << endl;
     srand(time(nullptr));
     /* Il seed del numero casuale usa time(nullptr), che da il numero di secondi passati dal 01/01/1970.
-    Visto che ogni volta che si esegue il programma time(ptr) cambia, il numero casuale cambierà ad ogni esecuzione. */
+    Visto che ogni volta che si esegue il programma time(nullptr) cambia, il numero casuale cambierà a ogni esecuzione. */
     int min, max, numero, cont=0;
     cout << "Ciao! Questo è \"Indovina il numero segreto\" Scegli il numero minimo e massimo (compresi)." << endl << "Inserisci il numero minimo. ";
     cin >> min;
@@ -25,7 +26,7 @@ int main() {
     cout << "Indovina il numero segreto! ";
     do {
         cout << (cont!=0 ? "Inserisci un altro numero! " : "");
-        /* Questo piccolo operatore ternario (che lei, prof, sa che amo) risolve il problema che abbiamo trovato
+        /* Questo piccolo operatore ternario (che voi sapete che amo) risolve il problema che abbiamo trovato
         oggi in classe che con il do while non si aveva un messaggio diverso */
         cin >> numero;
         if (numero>numero_segreto) {
