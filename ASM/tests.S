@@ -1,8 +1,8 @@
 #include <avr/io.h>
 .global _start
 _start:
-    RJMP STOP
-	LDI R16, 0b10101010
+    ;RJMP STOP
+    LDI R16, 0b10101010
     LDI R17, 0b01010101
     SER R18
     OUT _SFR_IO_ADDR(DDRB), R18
