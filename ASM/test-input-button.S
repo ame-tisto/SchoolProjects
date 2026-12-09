@@ -1,6 +1,7 @@
 #include <avr/io.h>
 .global _start
-RJMP stop
+;nvm ts is useless but wtv
+;RJMP stop
 _start:
     CLR R16
     SER R17
